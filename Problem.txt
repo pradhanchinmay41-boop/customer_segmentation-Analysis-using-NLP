@@ -1,0 +1,19 @@
+#Bussiness Problems:
+         predict customer review is it positive or negative
+
+1.First of all The main problem is it is a unstructured data and many unwanted word in the data whose are useless or irrelevant for project.
+2 we should predict customer review is it positive or negative
+ 
+* 1st Step -we do first delete the unwanted words using Regex ,Tokenization 
+* 2nd step - to convert unstructed data into structure data for this we use word    embedding system  like TF-IDF.
+* 3rd step- prediction 
+  1.for prediction 1st we should identify dependent variable .
+  2. after this in the basis of dependent variable it is binary 
+  3.for this we apply classification model like (liner Regression,knn,DT,RF) 
+  4. after apply these we should check bias variance and accuracy 
+  5. after we check we know high bias low variance i.e(Underfitting)
+* for tackle this we do data duplication and evaluate thn we get in linear regression model is give best accuracy    
+  
+
+ basis of this we predict customer review 
+
